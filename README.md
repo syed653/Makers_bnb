@@ -1,14 +1,34 @@
-# MakersBnB Python Project Seed
+**# 🏡 Makers BNB**
 
-This repo contains the seed codebase for the MakersBnB project in Python (using 
-Flask and Pytest).
+## 🚀 **Description**
 
-Someone in your team should "Use this template" to create a copy of the codebase on their GitHub account.
-Everyone in the team should then clone that copy of the repo to their local machine.
+A full-stack application inspired by Airbnb where users can create an account, make listings, request bookings for other listings, and accept or deny requests on their own properties.
 
-> NOTE: If you encounter a `ModuleNotFound` error, deactivate and then reactivate your virtual env. If that doesn't help, please reach out to your coach.
+Built in a week as an agile group project, we extended an existing codebase using Python, Flask, PostgreSQL, and Pytest. Collaborated through pair programming, TDD, daily standups, and a Trello Kanban board.
 
-## Setup
+## **Features**
+
+• Create account
+• Login to account
+• Create listings including dates available
+• Make requests on properties
+• Approve or deny requests on own properties
+• Interactive calendar for booking dates
+
+## **Tech Stack**
+
+Language: Python3
+Web Framework: Flask
+Database: PostgreSQL
+Testing: Pytest + Playwright
+
+## 🎥 **Demo**
+
+Walk through of the owner and user journey(signup -> request booking -> list a space -> check dates 
+available -> manage requests).
+[def]: demo.mp4
+
+## 🛠️ Setup
 
 ```shell
 # Set up the virtual environment
@@ -35,7 +55,18 @@ Everyone in the team should then clone that copy of the repo to their local mach
 (makersbnb-venv); pytest -sv
 
 # Run the app
-(makersbnb-venv); python app.py
+(makersbnb-venv); python3 app.py
 
-# Now visit http://localhost:5001/index in your browser
+# Now visit http://localhost:5001/ in your browser
 ```
+## **🎟️ Trello Ticket Example**
+
+[def]: image.png
+
+## **📋 Project Highlightse**
+
+* Collaborative agile delivery (pair programming)
+* Automated unit and browser testing with Pytest and Playwright
+* Built on and extended an existing codebase
+* Relational PostgreSQL database linking users, listings, and bookings
+* Dynamic booking calendar with date validation and approval workflows
