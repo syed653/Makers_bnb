@@ -26,7 +26,8 @@ Testing: Pytest + Playwright
 
 Walk through of the owner and user journey(signup -> request booking -> list a space -> check dates 
 available -> manage requests).
-[def]: demo.mp4
+
+https://github.com/syed653/Makers_bnb/blob/main/demo.mp4
 
 ## 🛠️ Setup
 
@@ -61,7 +62,7 @@ available -> manage requests).
 ```
 ## **🎟️ Trello Ticket Example**
 
-[def]: image.png
+https://github.com/syed653/Makers_bnb/blob/main/image.png
 
 ## **📋 Project Highlightse**
 
