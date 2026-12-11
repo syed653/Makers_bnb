@@ -1,19 +1,19 @@
-**# 🏡 Makers BNB**
-
-## 🚀 **Description**
+## 🏡 **Makers BNB**
 
 A full-stack application inspired by Airbnb where users can create an account, make listings, request bookings for other listings, and accept or deny requests on their own properties.
+
+## 🚀 **Description**
 
 Built in a week as an agile group project, we extended an existing codebase using Python, Flask, PostgreSQL, and Pytest. Collaborated through pair programming, TDD, daily standups, and a Trello Kanban board.
 
 ## **Features**
 
-• Create account
-• Login to account
-• Create listings including dates available
-• Make requests on properties
-• Approve or deny requests on own properties
-• Interactive calendar for booking dates
+- Create account
+- Login to account
+- Create listings including dates available
+- Make requests on properties
+- Approve or deny requests on own properties
+- Interactive calendar for booking dates
 
 ## **Tech Stack**
 
