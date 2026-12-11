@@ -17,17 +17,19 @@ Built in a week as an agile group project, we extended an existing codebase usin
 
 ## **Tech Stack**
 
-Language: Python3
-Web Framework: Flask
-Database: PostgreSQL
-Testing: Pytest + Playwright
+| Category | Technology |
+|---|---|
+| Language | Python 3 |
+| Web Framework | Flask |
+| Database | PostgreSQL |
+| Testing | Pytest + Playwright |
 
 ## 🎥 **Demo**
 
 Walk through of the owner and user journey(signup -> request booking -> list a space -> check dates 
 available -> manage requests).
 
-https://github.com/syed653/Makers_bnb/blob/main/demo.mp4
+<video src="https://github.com/syed653/Makers_bnb/blob/main/demo.mp4?raw=true" controls="controls" style="max-width: 100%;"></video>
 
 ## 🛠️ Setup
 
@@ -62,7 +64,7 @@ https://github.com/syed653/Makers_bnb/blob/main/demo.mp4
 ```
 ## **🎟️ Trello Ticket Example**
 
-https://github.com/syed653/Makers_bnb/blob/main/image.png
+<img src="https://github.com/syed653/Makers_bnb/raw/main/image.png" alt="Trello Ticket Example" width="600" />
 
 ## **📋 Project Highlightse**
 
