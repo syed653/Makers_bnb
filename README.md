@@ -29,7 +29,7 @@ Built in a week as an agile group project, we extended an existing codebase usin
 Walk through of the owner and user journey(signup -> request booking -> list a space -> check dates 
 available -> manage requests).
 
-<video src="https://github.com/syed653/Makers_bnb/raw/main/demo.mp4" controls width="640"></video>
+https://github.com/user-attachments/assets/556f371c-d45d-477b-a737-1088224db613
 
 ## 🛠️ Setup
 
